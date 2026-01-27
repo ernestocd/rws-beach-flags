@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 23 23"
+   height="23"
+   width="23"
+   version="1.1"
+   id="svg3"
+   sodipodi:docname="emergency-signage.svg"
+   xml:space="preserve"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   inkscape:export-filename="snorkeling.png"
+   inkscape:export-xdpi="150.26086"
+   inkscape:export-ydpi="150.26086"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"><defs
+     id="defs3"><style
+       id="style1">
+      .cls-1 {
+        stroke-width: 0px;
+      }
+    </style><style
+       type="text/css"
+       id="style1-7">
+   
+    .fil0 {fill:black;fill-rule:nonzero}
+   
+  </style></defs><sodipodi:namedview
+     id="namedview3"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="57.956522"
+     inkscape:cx="11.5"
+     inkscape:cy="11.5"
+     inkscape:window-width="3840"
+     inkscape:window-height="1529"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg3" /><title
+     id="title1">emergency-signage.svg</title><rect
+     fill="none"
+     x="0"
+     y="0"
+     width="23"
+     height="23"
+     id="rect1" /><g
+     id="rect2"
+     style="fill:#da2026;fill-opacity:1"><path
+       style="color:#000000;fill:#da2026;stroke-linejoin:round;-inkscape-stroke:none;fill-opacity:1"
+       d="M 11.5,1 C 17.317,1 22,5.683 22,11.5 22,17.317 17.317,22 11.5,22 5.683,22 1,17.317 1,11.5 1,5.683 5.683,1 11.5,1 Z"
+       id="path4" /><path
+       style="color:#000000;fill:#da2026;stroke-linejoin:round;-inkscape-stroke:none;fill-opacity:1"
+       d="M 11.5,0 C 5.1463036,0 0,5.1463036 0,11.5 0,17.853696 5.1463036,23 11.5,23 17.853696,23 23,17.853696 23,11.5 23,5.1463036 17.853696,0 11.5,0 Z m 0,2 C 16.780292,2 21,6.219708 21,11.5 21,16.780292 16.780292,21 11.5,21 6.219708,21 2,16.780292 2,11.5 2,6.219708 6.219708,2 11.5,2 Z"
+       id="path5" /></g><rect
+     x="1"
+     y="1"
+     width="21"
+     height="21"
+     rx="10.5"
+     ry="10.5"
+     fill="#ffffff"
+     id="rect3" /><metadata
+     id="metadata3"><rdf:RDF><cc:Work
+         rdf:about=""><dc:title>emergency-signage.svg</dc:title></cc:Work></rdf:RDF></metadata><g
+     id="g7"
+     transform="matrix(0.19598897,0,0,0.19598897,1.7001203,1.7002119)"
+     style="fill:#da2026;fill-opacity:1"><path
+       d="M 53.551,65.031 V 91.668 H 46.4494 V 65.031 l 2.1094,2.1094 c 0.79297,0.79297 2.0859,0.79297 2.8789,0 z M 50.6565,8.605 c -0.35938,-0.35938 -0.94922,-0.35938 -1.3086,0 l -28.223,28.219 c -0.35938,0.35938 -0.35938,0.94922 0,1.3086 l 28.223,28.223 c 0.35938,0.35938 0.94922,0.35938 1.3086,0 l 28.223,-28.223 c 0.35938,-0.35937 0.35938,-0.94922 0,-1.3086 z m -2.3906,36.02 h 3.4648 v 3.4648 H 48.2659 Z M 47.84793,26.867 h 4.3008 l -0.8125,15.324 h -2.6719 z m 2.5469,-13.566 23.785,23.785 c 0.21875,0.21875 0.21875,0.57031 0,0.78516 l -23.785,23.789 c -0.21875,0.21875 -0.57031,0.21875 -0.78516,0 l -23.789,-23.789 c -0.21875,-0.21875 -0.21875,-0.57031 0,-0.78516 l 23.789,-23.789 c 0.21484,-0.21484 0.56641,-0.21484 0.78516,0.0039 z m 11.105,12.68 11.5,11.5 -23,23 -23,-23 23,-23.004 z"
+       fill-rule="evenodd"
+       id="path1-2"
+       style="fill:#da2026;fill-opacity:1" /></g></svg>
