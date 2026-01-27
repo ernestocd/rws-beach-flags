@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 23 23"
+   height="23"
+   width="23"
+   version="1.1"
+   id="svg3"
+   sodipodi:docname="emergency-flag.svg"
+   xml:space="preserve"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   inkscape:export-filename="snorkeling.png"
+   inkscape:export-xdpi="150.26086"
+   inkscape:export-ydpi="150.26086"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"><defs
+     id="defs3"><style
+       id="style1">
+      .cls-1 {
+        stroke-width: 0px;
+      }
+    </style><style
+       type="text/css"
+       id="style1-7">
+   
+    .fil0 {fill:black;fill-rule:nonzero}
+   
+  </style></defs><sodipodi:namedview
+     id="namedview3"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="43.248805"
+     inkscape:cx="9.5147138"
+     inkscape:cy="15.410831"
+     inkscape:window-width="3840"
+     inkscape:window-height="1529"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg3" /><title
+     id="title1">emergency-flag.svg</title><rect
+     fill="none"
+     x="0"
+     y="0"
+     width="23"
+     height="23"
+     id="rect1" /><g
+     id="rect2"
+     style="fill:#da2026;fill-opacity:1"><path
+       style="color:#000000;fill:#da2026;stroke-linejoin:round;-inkscape-stroke:none;fill-opacity:1"
+       d="M 11.5,1 C 17.317,1 22,5.683 22,11.5 22,17.317 17.317,22 11.5,22 5.683,22 1,17.317 1,11.5 1,5.683 5.683,1 11.5,1 Z"
+       id="path4" /><path
+       style="color:#000000;fill:#da2026;stroke-linejoin:round;-inkscape-stroke:none;fill-opacity:1"
+       d="M 11.5,0 C 5.1463036,0 0,5.1463036 0,11.5 0,17.853696 5.1463036,23 11.5,23 17.853696,23 23,17.853696 23,11.5 23,5.1463036 17.853696,0 11.5,0 Z m 0,2 C 16.780292,2 21,6.219708 21,11.5 21,16.780292 16.780292,21 11.5,21 6.219708,21 2,16.780292 2,11.5 2,6.219708 6.219708,2 11.5,2 Z"
+       id="path5" /></g><rect
+     x="1"
+     y="1"
+     width="21"
+     height="21"
+     rx="10.5"
+     ry="10.5"
+     fill="#ffffff"
+     id="rect3" /><metadata
+     id="metadata3"><rdf:RDF><cc:Work
+         rdf:about=""><dc:title>emergency-flag.svg</dc:title></cc:Work></rdf:RDF></metadata><g
+     style="clip-rule:evenodd;fill-rule:evenodd;image-rendering:optimizeQuality;shape-rendering:geometricPrecision;text-rendering:geometricPrecision;fill:#da2026;fill-opacity:1"
+     id="g6"
+     transform="matrix(0.04745018,0,0,0.04745018,5.7348031,3.0064178)"><g
+       id="g1"
+       style="fill:#da2026;fill-opacity:1"><path
+         class="fil0"
+         d="M 243,3 C 168,143 94,-75 19,35 V 10 C 19,-3 0,-3 0,10 v 338 c 0,13 19,13 19,0 V 182 c 75,-110 149,108 224,-32 0,-49 0,-98 0,-146 z"
+         id="path1"
+         style="fill:#da2026;fill-opacity:1" /></g></g></svg>
